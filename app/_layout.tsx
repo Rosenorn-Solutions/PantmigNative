@@ -28,7 +28,6 @@ function WebHeader({ navigation, options, back }: any) {
   const logicalSegments = segments.filter((s) => !s?.startsWith?.('('));
   const tail = logicalSegments[logicalSegments.length - 1];
   const isRootish = logicalSegments.length === 0
-    || tail === 'index'
     || tail === 'login'
     || tail === 'register'
     || routeName === 'index'
